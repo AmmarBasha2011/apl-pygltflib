@@ -1,0 +1,20 @@
+{
+  "name": "pygltflib",
+  "package": "pygltflib",
+  "version": "1.0.0",
+  "title": "مكتبة pygltflib — مكتبة pygltflib للغة APL للغة APL",
+  "description": "مكتبة pygltflib للغة APL. كلمات عربية للغة APL تلف حزمة pygltflib.",
+  "entry": "pygltflib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pygltflib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pygltflib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pygltflib"
+}
